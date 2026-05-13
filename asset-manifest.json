@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/6B_e-commerce_Deploy/static/css/main.4289a7c4.chunk.css",
+    "main.js": "/6B_e-commerce_Deploy/static/js/main.fca860a3.chunk.js",
+    "main.js.map": "/6B_e-commerce_Deploy/static/js/main.fca860a3.chunk.js.map",
+    "runtime~main.js": "/6B_e-commerce_Deploy/static/js/runtime~main.80b425ed.js",
+    "runtime~main.js.map": "/6B_e-commerce_Deploy/static/js/runtime~main.80b425ed.js.map",
+    "static/css/2.7f1403ef.chunk.css": "/6B_e-commerce_Deploy/static/css/2.7f1403ef.chunk.css",
+    "static/js/2.fb5402a1.chunk.js": "/6B_e-commerce_Deploy/static/js/2.fb5402a1.chunk.js",
+    "static/js/2.fb5402a1.chunk.js.map": "/6B_e-commerce_Deploy/static/js/2.fb5402a1.chunk.js.map",
+    "index.html": "/6B_e-commerce_Deploy/index.html",
+    "precache-manifest.7167512964da212d8e9933ff9efe2e45.js": "/6B_e-commerce_Deploy/precache-manifest.7167512964da212d8e9933ff9efe2e45.js",
+    "service-worker.js": "/6B_e-commerce_Deploy/service-worker.js",
+    "static/css/2.7f1403ef.chunk.css.map": "/6B_e-commerce_Deploy/static/css/2.7f1403ef.chunk.css.map",
+    "static/css/main.4289a7c4.chunk.css.map": "/6B_e-commerce_Deploy/static/css/main.4289a7c4.chunk.css.map",
+    "static/media/logo.svg": "/6B_e-commerce_Deploy/static/media/logo.9f7e506d.svg"
+  }
+}
